@@ -1,0 +1,3 @@
+experiment,best_baseline_model,best_baseline_acc,best_baseline_f1,best_baseline_auc,best_baseline_mcc,ensemble_acc,ensemble_f1,ensemble_auc,ensemble_mcc,f1_margin,acc_margin
+with_result,LogisticRegression,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0
+without_result,SVM,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0

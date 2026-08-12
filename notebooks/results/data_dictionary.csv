@@ -1,0 +1,13 @@
+feature,type,description,sensitive
+A1_Score..A10_Score,Binary (0/1),AQ-10 screening item responses (behavioral),False
+age,Numeric,Respondent age in years,True
+gender,Categorical,Respondent gender,True
+ethnicity,Categorical,Self-reported ethnicity,True
+jaundice,Binary,Born with jaundice (yes/no),False
+austim,Binary,"Family member with autism (yes/no) — possible leakage-adjacent proxy, analyzed separately from purely behavioral features",False
+contry_of_res,Categorical,Country of residence,True
+used_app_before,Binary,Used a screening app before,False
+result,Numeric,"AQ-10 total score — DERIVED FROM A1-A10, high leakage risk if the target itself is threshold-derived from this score; tested with and without in the ablation study",False
+age_desc,Categorical,Age bracket description (often constant for the adult subset),False
+relation,Categorical,Who completed the questionnaire (self/parent/relative),False
+class,Binary (target),Screening-instrument-derived label: ASD traits detected / not detected. NOT a clinical diagnosis.,False

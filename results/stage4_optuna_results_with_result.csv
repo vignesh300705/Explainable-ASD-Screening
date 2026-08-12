@@ -1,0 +1,8 @@
+experiment,model,best_cv_roc_auc,best_params
+with_result,LogisticRegression,1.0,"{'C': 0.24810409748678125, 'solver': 'lbfgs'}"
+with_result,RandomForest,1.0,"{'n_estimators': 150, 'max_depth': 15, 'min_samples_split': 8, 'min_samples_leaf': 3}"
+with_result,SVM,1.0,"{'C': 0.03549878832196503, 'kernel': 'linear', 'gamma': 'scale'}"
+with_result,GradientBoosting,1.0,"{'n_estimators': 100, 'learning_rate': 0.17254716573280354, 'max_depth': 7}"
+with_result,AdaBoost,1.0,"{'n_estimators': 90, 'learning_rate': 0.7969454818643931}"
+with_result,XGBoost,1.0,"{'n_estimators': 100, 'learning_rate': 0.17254716573280354, 'max_depth': 7, 'subsample': 0.8394633936788146, 'colsample_bytree': 0.6624074561769746}"
+with_result,LightGBM,1.0,"{'n_estimators': 100, 'learning_rate': 0.17254716573280354, 'num_leaves': 50, 'max_depth': 7}"

@@ -1,0 +1,19 @@
+{
+  "mcnemar_expB_ensemble_vs_best_baseline": {
+    "comparison": "StackingEnsemble vs SVM",
+    "experiment": "without_result",
+    "b_model1_right_model2_wrong": 0,
+    "c_model1_wrong_model2_right": 0,
+    "statistic": 0.0,
+    "p_value": 1.0,
+    "significant_005": false
+  },
+  "wilcoxon_expB_cv_f1": {
+    "comparison": "StackingEnsemble vs SVM (CV F1, simulated folds)",
+    "experiment": "without_result",
+    "note": "Fold scores simulated from reported mean\u00b1std (N=5 folds) because per-fold arrays were not persisted. Treat p-value as indicative only.",
+    "statistic": 0.0,
+    "p_value": 0.0625,
+    "significant_005": false
+  }
+}

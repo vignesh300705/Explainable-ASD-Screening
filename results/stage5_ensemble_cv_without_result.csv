@@ -1,0 +1,4 @@
+experiment,model,metric,mean,std
+without_result,StackingEnsemble,accuracy,0.9982300884955752,0.003539823008849563
+without_result,StackingEnsemble,f1,0.9966101694915255,0.006779661016949134
+without_result,StackingEnsemble,roc_auc,1.0,0.0
